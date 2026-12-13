@@ -41,7 +41,7 @@ export const OH_SONG_SETTINGS = Object.freeze({
     related: Object.freeze(["not-your-bot-beep-sleep", "wellwolf-howl-lehluya", "hallucinating-dum-dum"])
   }),
   "wellwolf-howl-lehluya": Object.freeze({
-    enabled: true,
+    enabled: false,
     related: Object.freeze(["do-the-panicarena", "glittaa-phoenix", "opa-pa-pa-party"])
   }),
   "opa-pa-pa-party": Object.freeze({
